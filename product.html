@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Excellence | Freedom Printers Catalog</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Explore UAE's premier corporate gift collection. From high-tech accessories to sustainable luxury, find the perfect promotional items for your brand.">
+    
+    <!-- Open Graph / Twitter -->
+    <meta property="og:title" content="Product Excellence | Freedom Printers Catalog">
+    <meta property="og:description" content="Discover 1000+ premium corporate gifts with custom branding options.">
+    <meta property="og:image" content="images/general/freedom-logo.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/general/favicon.ico">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="images/general/freedom-logo.jpg" alt="Freedom Printers">
+                    <span>Freedom Printers</span>
+                </a>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="product.html" class="nav-link active">Products</a></li>
+                    <li><a href="client.html" class="nav-link">Clients</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="contact.html" class="nav-cta">Get Quote <i class="fas fa-arrow-right"></i></a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="reveal">Product Catalog</h1>
+            <p class="reveal">Industry-leading corporate gifts and promotional solutions for elite brands.</p>
+            <ul class="breadcrumb reveal">
+                <li><a href="index.html">Home</a></li>
+                <li>Products</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Search & Filter -->
+    <section class="section-sm bg-light">
+        <div class="container">
+            <div class="grid grid-2" style="align-items: flex-end; gap:32px;">
+                <div class="reveal">
+                    <label class="form-label" style="margin-bottom:12px;">Search Collection</label>
+                    <div style="position:relative;">
+                        <input type="text" id="search-input" class="form-input" placeholder="Search by name or category..." style="padding-left:48px; border-radius:var(--r-full);">
+                        <i class="fas fa-search" style="position:absolute; left:20px; top:50%; transform:translateY(-50%); color:var(--text-4);"></i>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <div class="hero-tags" id="filter-container">
+                        <button class="filter-btn active" data-filter="all">All Items</button>
+                        <button class="filter-btn" data-filter="cables">Cables</button>
+                        <button class="filter-btn" data-filter="drinkware">Drinkware</button>
+                        <button class="filter-btn" data-filter="audio">Audio</button>
+                        <button class="filter-btn" data-filter="eco">Eco-Friendly</button>
+                        <button class="filter-btn" data-filter="organizers">Organizers</button>
+                        <button class="filter-btn" data-filter="gifts">Gift Sets</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="section">
+        <div class="container">
+            <div id="product-grid" class="product-grid reveal">
+                <!-- Cables -->
+                <div class="product-item reveal" data-category="cables">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/CABLES, ADAPTER & MOBILE STAND/FLEXIBLE 3 IN1 USB CHARGING CABLE.jpg" alt="3-in-1 Cable">
+                            <span class="product-badge">Top Seller</span>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-sku">SKU: FP-CBL-01</span>
+                            <h3 class="product-name">3-in-1 USB Charging Cable</h3>
+                            <p class="product-description">Flexible and durable multi-device charging solution for modern executives.</p>
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-sm" onclick="app.openProductModal('cables-01')">Details</button>
+                                <button class="btn btn-outline btn-sm">Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item reveal" data-category="cables">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/CABLES, ADAPTER & MOBILE STAND/MULTI CHARGING RETRACTABLE CABLE 3 IN 1.jpg" alt="Retractable Cable">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-sku">SKU: FP-CBL-02</span>
+                            <h3 class="product-name">Retractable 3-in-1 Cable</h3>
+                            <p class="product-description">Compact and portable charging kit, perfect for travel and daily commute.</p>
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-outline btn-sm">Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinkware -->
+                <div class="product-item reveal" data-category="drinkware">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/DRINK WARE/Electric mug.jpg" alt="Electric Mug">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-sku">SKU: FP-DW-05</span>
+                            <h3 class="product-name">Smart Temperature Mug</h3>
+                            <p class="product-description">High-grade electric insulated mug with temperature retention technology.</p>
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-outline btn-sm">Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Eco Friendly -->
+                <div class="product-item reveal" data-category="eco">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/ECO FRIENDLY PRODUCTS/BAMBOO STAINLESS STEEL DRINKWARE.jpg" alt="Bamboo Bottle" onerror="this.src='images/general/placeholder-product.jpg'">
+                            <span class="product-badge">Sustainable</span>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-sku">SKU: FP-ECO-12</span>
+                            <h3 class="product-name">Bamboo Stainless Drinkware</h3>
+                            <p class="product-description">Elegant fusion of sustainable bamboo and medical-grade stainless steel.</p>
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-outline btn-sm">Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Audio -->
+                <div class="product-item reveal" data-category="audio">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="images/products/EARBUDS & SPEAKERS/PORTABLE BLUETOOTH SPEAKER.jpg" alt="BT Speaker">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-sku">SKU: FP-AUD-08</span>
+                            <h3 class="product-name">Pro Portable Speaker</h3>
+                            <p class="product-description">Crystal clear wireless audio in a premium compact metallic chassis.</p>
+                            <div class="product-actions">
+                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-outline btn-sm">Quote</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="no-results" style="display:none; text-align:center; padding:80px 0;">
+                <i class="fas fa-search" style="font-size:3rem; color:var(--border); margin-bottom:20px;"></i>
+                <h3>No products found</h3>
+                <p>Try adjusting your search or filters to find what you're looking for.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <a href="index.html" class="logo" style="margin-bottom:24px; color:#fff;">
+                        <img src="images/general/freedom-logo.jpg" alt="Freedom Printers">
+                        <span>Freedom Printers</span>
+                    </a>
+                    <p>UAE's premier partner for high-end corporate gifts and branding solutions since 2014.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="product.html">Products</a>
+                        <a href="client.html">Clients</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Explore</h3>
+                    <div class="footer-links">
+                        <a href="#">Technology</a>
+                        <a href="#">Sustainable</a>
+                        <a href="#">Luxury Sets</a>
+                        <a href="#">Custom Branding</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <div class="footer-links">
+                        <p><i class="fas fa-phone"></i> +971 50 123 4567</p>
+                        <p><i class="fas fa-envelope"></i> info@freedomprinters.ae</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Business Bay, Dubai</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Freedom Printers UAE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-container">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/971501234567?text=Hello%20Freedom%20Printers" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const productItems = document.querySelectorAll('.product-item');
+            const searchInput = document.getElementById('search-input');
+            const noResults = document.getElementById('no-results');
+
+            function applyFilter() {
+                const activeFilter = document.querySelector('.filter-btn.active').getAttribute('data-filter');
+                const searchTerm = searchInput.value.toLowerCase();
+                let visibleCount = 0;
+
+                productItems.forEach(item => {
+                    const category = item.getAttribute('data-category');
+                    const text = item.innerText.toLowerCase();
+                    const matchesFilter = activeFilter === 'all' || category === activeFilter;
+                    const matchesSearch = text.includes(searchTerm);
+
+                    if (matchesFilter && matchesSearch) {
+                        item.style.display = '';
+                        visibleCount++;
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+
+                noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+            }
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    applyFilter();
+                });
+            });
+
+            searchInput.addEventListener('input', applyFilter);
+        });
+    </script>
+</body>
+</html>

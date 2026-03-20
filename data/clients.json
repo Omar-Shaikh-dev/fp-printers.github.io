@@ -1,0 +1,130 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "name": "Emirates Airlines",
+      "logo": "emirates-logo.png",
+      "industry": "Aviation",
+      "country": "UAE"
+    },
+    {
+      "id": 2,
+      "name": "ADNOC",
+      "logo": "adnoc-logo.png",
+      "industry": "Oil & Gas",
+      "country": "UAE"
+    },
+    {
+      "id": 3,
+      "name": "Dubai Municipality",
+      "logo": "dubai-municipality-logo.png",
+      "industry": "Government",
+      "country": "UAE"
+    },
+    {
+      "id": 4,
+      "name": "Etisalat",
+      "logo": "etisalat-logo.png",
+      "industry": "Telecommunications",
+      "country": "UAE"
+    },
+    {
+      "id": 5,
+      "name": "Dubai Islamic Bank",
+      "logo": "dib-logo.png",
+      "industry": "Banking",
+      "country": "UAE"
+    },
+    {
+      "id": 6,
+      "name": "Jumeirah Group",
+      "logo": "jumeirah-logo.png",
+      "industry": "Hospitality",
+      "country": "UAE"
+    },
+    {
+      "id": 7,
+      "name": "Dubai Airports",
+      "logo": "dubai-airports-logo.png",
+      "industry": "Aviation",
+      "country": "UAE"
+    },
+    {
+      "id": 8,
+      "name": "DEWA",
+      "logo": "dewa-logo.png",
+      "industry": "Utilities",
+      "country": "UAE"
+    },
+    {
+      "id": 9,
+      "name": "Mashreq Bank",
+      "logo": "mashreq-logo.png",
+      "industry": "Banking",
+      "country": "UAE"
+    },
+    {
+      "id": 10,
+      "name": "Dubai Health Authority",
+      "logo": "dha-logo.png",
+      "industry": "Healthcare",
+      "country": "UAE"
+    },
+    {
+      "id": 11,
+      "name": "Abu Dhabi Commercial Bank",
+      "logo": "adcb-logo.png",
+      "industry": "Banking",
+      "country": "UAE"
+    },
+    {
+      "id": 12,
+      "name": "Dubai Metro",
+      "logo": "dubai-metro-logo.png",
+      "industry": "Transportation",
+      "country": "UAE"
+    },
+    {
+      "id": 13,
+      "name": "Noor Bank",
+      "logo": "noor-bank-logo.png",
+      "industry": "Banking",
+      "country": "UAE"
+    },
+    {
+      "id": 14,
+      "name": "DP World",
+      "logo": "dp-world-logo.png",
+      "industry": "Logistics",
+      "country": "UAE"
+    },
+    {
+      "id": 15,
+      "name": "RAK Bank",
+      "logo": "rak-bank-logo.png",
+      "industry": "Banking",
+      "country": "UAE"
+    },
+    {
+      "id": 16,
+      "name": "Sharjah Municipality",
+      "logo": "sharjah-municipality-logo.png",
+      "industry": "Government",
+      "country": "UAE"
+    },
+    {
+      "id": 17,
+      "name": "Al Futtaim Group",
+      "logo": "al-futtaim-logo.png",
+      "industry": "Retail",
+      "country": "UAE"
+    },
+    {
+      "id": 18,
+      "name": "Majid Al Futtaim",
+      "logo": "maf-logo.png",
+      "industry": "Real Estate",
+      "country": "UAE"
+    }
+  ]
+}

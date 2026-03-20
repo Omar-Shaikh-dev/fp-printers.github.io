@@ -1,0 +1,404 @@
+{
+  "categories": [
+    {
+      "id": "technology-gifts",
+      "name": "Technology Gifts",
+      "description": "Wireless Fast Charging Stand, Multi-Purpose Charging Organizer, Magnetic Wireless Power Bank",
+      "products": [
+        {
+          "id": "AK125",
+          "sku": "AK 125",
+          "name": "Wireless Fast Charging Stand",
+          "description": "Premium wireless charging stand with fast charging capabilities. Perfect for desk setup and corporate gifts.",
+          "category": "technology-gifts",
+          "subcategory": "Wireless Chargers",
+          "image": "wireless-charging-stand.jpg",
+          "specifications": {
+            "power": "15W Fast Charging",
+            "compatibility": "Qi-enabled devices",
+            "material": "Premium ABS + Aluminum",
+            "dimensions": "120x80x150mm"
+          },
+          "printing_options": [
+            "Laser Engraving",
+            "UV Printing",
+            "Embossed Logo"
+          ],
+          "colors": ["Black", "White", "Silver"],
+          "min_order": 50,
+          "featured": true
+        },
+        {
+          "id": "AMP070",
+          "sku": "AMP 070",
+          "name": "Multi-Purpose Charging Organizer",
+          "description": "Desktop organizer with built-in wireless charging pad and multiple compartments for office essentials.",
+          "category": "technology-gifts",
+          "subcategory": "Desk Organizers",
+          "image": "charging-organizer.jpg",
+          "specifications": {
+            "power": "10W Wireless Charging",
+            "compartments": "4 storage areas",
+            "material": "Eco-friendly Bamboo",
+            "dimensions": "200x150x80mm"
+          },
+          "printing_options": [
+            "Laser Engraving",
+            "Screen Printing"
+          ],
+          "colors": ["Natural Wood", "Dark Wood"],
+          "min_order": 25,
+          "featured": true
+        },
+        {
+          "id": "MPB350",
+          "sku": "MPB 350",
+          "name": "Magnetic Wireless Power Bank",
+          "description": "Portable magnetic power bank with wireless charging and USB-C fast charging support.",
+          "category": "technology-gifts",
+          "subcategory": "Power Banks",
+          "image": "magnetic-powerbank.jpg",
+          "specifications": {
+            "capacity": "10000mAh",
+            "wireless_power": "15W Magnetic Charging",
+            "wired_power": "20W USB-C PD",
+            "material": "Aluminum Alloy"
+          },
+          "printing_options": [
+            "Laser Engraving",
+            "UV Printing"
+          ],
+          "colors": ["Space Gray", "Silver", "Blue"],
+          "min_order": 100,
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "eco-friendly",
+      "name": "Eco Friendly Products",
+      "description": "Light Up Logo Bamboo Wireless Power Banks, Bamboo Water Bottle, Wooden USB Flash Drives",
+      "products": [
+        {
+          "id": "BWP200",
+          "sku": "BWP 200",
+          "name": "Bamboo Wireless Power Bank with Light-up Logo",
+          "description": "Sustainable bamboo power bank with LED logo illumination and wireless charging capability.",
+          "category": "eco-friendly",
+          "subcategory": "Power Banks",
+          "image": "bamboo-powerbank.jpg",
+          "specifications": {
+            "capacity": "8000mAh",
+            "wireless_power": "10W",
+            "material": "100% Natural Bamboo",
+            "led_feature": "Custom Logo Illumination"
+          },
+          "printing_options": [
+            "Laser Engraving",
+            "LED Logo Customization"
+          ],
+          "colors": ["Natural Bamboo"],
+          "min_order": 50,
+          "featured": true
+        },
+        {
+          "id": "BWB400",
+          "sku": "BWB 400",
+          "name": "Bamboo Water Bottle",
+          "description": "Eco-friendly bamboo water bottle with leak-proof design and temperature retention.",
+          "category": "eco-friendly",
+          "subcategory": "Drinkware",
+          "image": "bamboo-bottle.jpg",
+          "specifications": {
+            "capacity": "500ml",
+            "material": "Bamboo Fiber + Stainless Steel",
+            "features": "Double Wall Insulation",
+            "temperature": "Keeps hot/cold for 6 hours"
+          },
+          "printing_options": [
+            "Laser Engraving",
+            "Screen Printing",
+            "Embossed Logo"
+          ],
+          "colors": ["Natural", "Green", "Brown"],
+          "min_order": 100,
+          "featured": false
+        },
+        {
+          "id": "WUSB100",
+          "sku": "WUSB 100",
+          "name": "Wooden USB Flash Drive",
+          "description": "Premium wooden USB drive with personalized engraving options.",
+          "category": "eco-friendly",
+          "subcategory": "USB Drives",
+          "image": "wooden-usb.jpg",
+          "specifications": {
+            "capacity": "8GB - 64GB",
+            "material": "Premium Walnut Wood",
+            "interface": "USB 3.0",
+            "compatibility": "Windows, Mac, Linux"
+          },
+          "printing_options": [
+            "Laser Engraving",
+            "Color Printing"
+          ],
+          "colors": ["Walnut", "Bamboo", "Cherry"],
+          "min_order": 50,
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "usb-flash-drives",
+      "name": "USB Flash Drives",
+      "description": "OTG Swivel USB Flash Drive, Light Up Logo USB, ECO Friendly USB, Leather USB Flash Drive",
+      "products": [
+        {
+          "id": "OTGS200",
+          "sku": "OTGS 200",
+          "name": "OTG Swivel USB Flash Drive",
+          "description": "Dual connector USB drive with swivel design for smartphones and computers.",
+          "category": "usb-flash-drives",
+          "subcategory": "OTG Drives",
+          "image": "otg-swivel-usb.jpg",
+          "specifications": {
+            "capacity": "16GB - 128GB",
+            "connectors": "USB-A + USB-C/Micro USB",
+            "material": "Metal Aluminum",
+            "interface": "USB 3.1"
+          },
+          "printing_options": [
+            "Laser Engraving",
+            "Color Printing"
+          ],
+          "colors": ["Silver", "Gold", "Black"],
+          "min_order": 100,
+          "featured": true
+        },
+        {
+          "id": "LUSB150",
+          "sku": "LUSB 150",
+          "name": "Light Up Logo USB Drive",
+          "description": "USB flash drive with illuminated custom logo for enhanced brand visibility.",
+          "category": "usb-flash-drives",
+          "subcategory": "LED USB Drives",
+          "image": "light-up-usb.jpg",
+          "specifications": {
+            "capacity": "8GB - 64GB",
+            "led_feature": "Custom Logo Illumination",
+            "material": "Crystal + Metal",
+            "interface": "USB 2.0"
+          },
+          "printing_options": [
+            "3D Laser Engraving",
+            "LED Logo Customization"
+          ],
+          "colors": ["Clear", "Blue", "Red"],
+          "min_order": 50,
+          "featured": false
+        },
+        {
+          "id": "LUSB300",
+          "sku": "LUSB 300",
+          "name": "Leather USB Flash Drive",
+          "description": "Premium leather-wrapped USB drive with elegant design and customization options.",
+          "category": "usb-flash-drives",
+          "subcategory": "Premium USB",
+          "image": "leather-usb.jpg",
+          "specifications": {
+            "capacity": "16GB - 128GB",
+            "material": "Genuine Leather + Metal",
+            "interface": "USB 3.0",
+            "features": "Magnetic Closure"
+          },
+          "printing_options": [
+            "Embossed Logo",
+            "Laser Engraving",
+            "Hot Stamping"
+          ],
+          "colors": ["Black", "Brown", "Tan"],
+          "min_order": 25,
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "cables-adapters",
+      "name": "Cables, Adapter & Mobile Stand",
+      "description": "Storage Box USB Cable, Light-up Logo Cable, Travel Adapter, Foldable Mobile Phone Holder",
+      "products": [
+        {
+          "id": "SBC100",
+          "sku": "SBC 100",
+          "name": "Storage Box USB Cable",
+          "description": "Multi-port USB cable with compact storage case for organized cable management.",
+          "category": "cables-adapters",
+          "subcategory": "USB Cables",
+          "image": "storage-box-cable.jpg",
+          "specifications": {
+            "connectors": "USB-C, Lightning, Micro USB",
+            "length": "1.2m",
+            "material": "TPE + Aluminum",
+            "storage": "Compact carry case"
+          },
+          "printing_options": [
+            "Logo on Case",
+            "Cable Customization"
+          ],
+          "colors": ["Black", "White", "Blue"],
+          "min_order": 100,
+          "featured": true
+        },
+        {
+          "id": "LUC200",
+          "sku": "LUC 200",
+          "name": "Light-up Logo Cable",
+          "description": "Premium charging cable with illuminated brand logo for enhanced visibility.",
+          "category": "cables-adapters",
+          "subcategory": "LED Cables",
+          "image": "light-up-cable.jpg",
+          "specifications": {
+            "connectors": "USB-A to USB-C",
+            "length": "1m",
+            "led_feature": "Flowing light animation",
+            "material": "Braided Nylon"
+          },
+          "printing_options": [
+            "LED Logo Display",
+            "Custom Light Patterns"
+          ],
+          "colors": ["Red LED", "Blue LED", "Green LED"],
+          "min_order": 50,
+          "featured": false
+        },
+        {
+          "id": "FMS150",
+          "sku": "FMS 150",
+          "name": "Foldable Mobile Phone Holder",
+          "description": "Adjustable and portable phone stand with premium finish and custom branding options.",
+          "category": "cables-adapters",
+          "subcategory": "Mobile Stands",
+          "image": "foldable-phone-stand.jpg",
+          "specifications": {
+            "compatibility": "4-12 inch devices",
+            "material": "Aluminum Alloy",
+            "adjustment": "Multi-angle adjustment",
+            "weight": "150g"
+          },
+          "printing_options": [
+            "Laser Engraving",
+            "Screen Printing"
+          ],
+          "colors": ["Silver", "Black", "Rose Gold"],
+          "min_order": 50,
+          "featured": false
+        }
+      ]
+    },
+    {
+      "id": "gift-sets",
+      "name": "Promotional Gift Sets",
+      "description": "Eco Friendly Gift Sets, Promotional Gift Sets",
+      "products": [
+        {
+          "id": "EGS500",
+          "sku": "EGS 500",
+          "name": "Eco Friendly Corporate Gift Set",
+          "description": "Complete eco-friendly gift set including bamboo items and sustainable accessories.",
+          "category": "gift-sets",
+          "subcategory": "Eco Sets",
+          "image": "eco-gift-set.jpg",
+          "specifications": {
+            "includes": "Bamboo Power Bank, Water Bottle, Notebook, Pen",
+            "material": "Bamboo, Recycled Materials",
+            "packaging": "Eco-friendly Gift Box",
+            "customization": "Full branding available"
+          },
+          "printing_options": [
+            "Laser Engraving on all items",
+            "Custom packaging design",
+            "Branded gift box"
+          ],
+          "colors": ["Natural", "Green Theme"],
+          "min_order": 25,
+          "featured": true
+        },
+        {
+          "id": "PGS300",
+          "sku": "PGS 300",
+          "name": "Premium Corporate Gift Set",
+          "description": "High-end promotional gift set with technology items and premium accessories.",
+          "category": "gift-sets",
+          "subcategory": "Premium Sets",
+          "image": "premium-gift-set.jpg",
+          "specifications": {
+            "includes": "Wireless Charger, Power Bank, USB Drive, Branded Pen",
+            "material": "Premium Metal & Leather",
+            "packaging": "Luxury Gift Box",
+            "warranty": "1 year on electronic items"
+          },
+          "printing_options": [
+            "Laser engraving",
+            "Embossed logo",
+            "Custom packaging"
+          ],
+          "colors": ["Executive Black", "Corporate Blue"],
+          "min_order": 10,
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "portfolio-organizer",
+      "name": "Portfolio Organizer",
+      "description": "Portfolio Organizer, A5 Organizer Office accessories",
+      "products": [
+        {
+          "id": "PO400",
+          "sku": "PO 400",
+          "name": "Executive Portfolio Organizer",
+          "description": "Professional portfolio organizer with multiple compartments and premium finish.",
+          "category": "portfolio-organizer",
+          "subcategory": "Executive",
+          "image": "executive-portfolio.jpg",
+          "specifications": {
+            "size": "A4 Document holder",
+            "material": "Premium PU Leather",
+            "features": "Card slots, pen holders, notepad",
+            "closure": "Zipper closure"
+          },
+          "printing_options": [
+            "Embossed logo",
+            "Hot stamping",
+            "Screen printing"
+          ],
+          "colors": ["Black", "Brown", "Navy Blue"],
+          "min_order": 25,
+          "featured": false
+        },
+        {
+          "id": "A5O200",
+          "sku": "A5O 200",
+          "name": "A5 Compact Organizer",
+          "description": "Compact A5 size organizer perfect for meetings and daily use.",
+          "category": "portfolio-organizer",
+          "subcategory": "Compact",
+          "image": "a5-organizer.jpg",
+          "specifications": {
+            "size": "A5 (210 x 148mm)",
+            "material": "Synthetic Leather",
+            "features": "Notepad, pen holder, business card slots",
+            "closure": "Elastic band"
+          },
+          "printing_options": [
+            "Embossed logo",
+            "Screen printing"
+          ],
+          "colors": ["Black", "Blue", "Red"],
+          "min_order": 50,
+          "featured": false
+        }
+      ]
+    }
+  ]
+}
